@@ -56,3 +56,5 @@
 | uvrB   | L                   | COG0556   | TIGR00631    | UvrABC system protein B                     |
 | ybeY   | J                   | COG0319   | TIGR00043    | Endoribonuclease YbeY                       |
 | ychF   | J                   | COG0012   | TIGR00092    | Ribosome-binding ATPase YchF                |
+
+For more infomation: https://link.springer.com/content/pdf/10.1007/s12275-018-8014-6.pdf
