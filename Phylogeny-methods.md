@@ -12,5 +12,5 @@
 
 > Note: The -m '' parameter was set to "auto," enabling ModelFinder to determine the best substitution model for the input sequences. This approach is highly recommended, as it ensures optimal model selection. In this case, the best model identified was GTR+F+R10 (further details can be found in the report).
 
-4. The tree vizualization was performed by [ETE toolkit](https://github.com/etetoolkit/ete) and [Figtree](http://tree.bio.ed.ac.uk/software/figtree/)
+4. The tree visualization  was performed by [ETE toolkit](https://github.com/etetoolkit/ete) and [Figtree](http://tree.bio.ed.ac.uk/software/figtree/)
  
